@@ -1,0 +1,31 @@
+week-01:
+1. https://leetcode.com/problems/two-sum/submissions/2213766083/?search=1
+
+2.  https://leetcode.com/problems/contains-duplicate/submissions/2213767449/?search=217
+
+3. https://leetcode.com/problems/missing-number/submissions/2213769195/?search=268
+
+4.https://leetcode.com/problems/maximum-subarray/submissions/2213770594/?search=53
+
+5.https://leetcode.com/problems/count-primes/submissions/2213771813/?search=204
+
+6.https://leetcode.com/problems/sqrtx/submissions/2213772480/?search=69
+
+7.https://leetcode.com/problems/number-of-good-pairs/submissions/2213772964/?search=1512
+
+8.https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/submissions/2213774639/?search=167
+
+9.https://leetcode.com/problems/contains-duplicate-ii/submissions/2213775527/?search=219
+
+10.https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/submissions/2213776031/?search=448
+
+11.https://leetcode.com/problems/maximum-sum-circular-subarray/submissions/2213776638/?search=918
+
+12.https://leetcode.com/problems/closest-prime-numbers-in-range/submissions/2213778119/?search=2523
+
+13.https://leetcode.com/problems/first-missing-positive/submissions/2213778707/?search=41
+
+14.https://leetcode.com/problems/count-number-of-bad-pairs/submissions/2213779344/?search=2364
+
+15.https://leetcode.com/problems/majority-element-ii/submissions/2213779920/?search=229
+
